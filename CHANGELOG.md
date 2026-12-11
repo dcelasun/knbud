@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.6](https://github.com/dcelasun/knbud/compare/v1.0.5...v1.0.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.4 ([3433404](https://github.com/dcelasun/knbud/commit/34334040f15b3f62602515ad04485d6c2a5f732b))
+* **deps:** update kubernetes monorepo to v0.37.4 ([67137af](https://github.com/dcelasun/knbud/commit/67137af7fdf261367e77a07760a5fc77d4eca622))
+
 ## [1.0.5](https://github.com/dcelasun/knbud/compare/v1.0.4...v1.0.5) (2026-12-08)
 
 
