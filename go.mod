@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/samber/lo v1.53.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.16.0
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
